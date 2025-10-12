@@ -1,5 +1,3 @@
-(copy by https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt)
-
 Attribution-NonCommercial-ShareAlike 4.0 International
 
 =======================================================================
